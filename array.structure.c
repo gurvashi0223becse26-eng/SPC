@@ -1,0 +1,22 @@
+#include<stdio.h>
+#include<string.h>
+struct studentinfo{
+    int id;
+    char name[100];
+    int rollno;
+    float marks;
+};
+int main(){
+    int n,i;
+    scanf("%d",&n);
+    struct studentinfo s1[n];
+    for(i=0;i<n;i++){
+        scanf("%d %d %s %f",&s[i].id,&s[i].rollno,&s[i].name,&s[i].marks);
+    }
+    printf("\n=======\n");
+    for(i=0;i<n;i++){
+        printf("%d %d %s %f",s[i].id,s[i].rollno,s[i].name,s[i].marks);
+    } 
+
+
+}
