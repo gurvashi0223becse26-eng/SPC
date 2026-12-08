@@ -1,0 +1,2 @@
+This program defines isPrime(int num) to test divisibility from 2 up to $\sqrt{\text{num}}$.main() loops through integers from 10 to 50 and calls isPrime() on each value.
+Every integer that returns 1 is printed as a prime number in the range.

@@ -1,0 +1,1 @@
+This program represents complex numbers using struct Complex with real and imag float members.addComplex() adds the real and imaginary parts of two structures separately and returns the result.main() displays both complex numbers alongside their computed sum.

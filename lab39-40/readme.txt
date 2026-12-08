@@ -1,0 +1,1 @@
+This program defines three functions: factorial(), checkPrime(), and pointer-based swap(int *x, int *y).factorial() and checkPrime() use call-by-value to compute 6! and verify if 29 is prime.swap() dereferences integer pointers to exchange the values of a and b directly in memory.

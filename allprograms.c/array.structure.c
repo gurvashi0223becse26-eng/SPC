@@ -11,11 +11,11 @@ int main(){
     scanf("%d",&n);
     struct studentinfo s1[n];
     for(i=0;i<n;i++){
-        scanf("%d %d %s %f",&s[i].id,&s[i].rollno,&s[i].name,&s[i].marks);
+        scanf("%d %d %s %f",&s1[i].id,&s1[i].rollno,&s1[i].name,&s1[i].marks);
     }
     printf("\n=======\n");
     for(i=0;i<n;i++){
-        printf("%d %d %s %f",s[i].id,s[i].rollno,s[i].name,s[i].marks);
+        printf("%d %d %s %f",s1[i].id,s1[i].rollno,s1[i].name,s1[i].marks);
     } 
 
 

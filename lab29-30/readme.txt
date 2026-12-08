@@ -1,0 +1,2 @@
+This program normalizes an input character with tolower() and groups vowel cases in a switch block to detect vowels or consonants.
+A second switch (num > 0) statement branches into a nested switch (num < 0) to classify an integer as positive, negative, or zero.isalpha() ensures non-alphabetic characters are handled accurately in the first check.
